@@ -1,6 +1,11 @@
 /* =========================================================
-   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (Scaled 630x630)
+   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (Full View)
    ========================================================= */
+
+html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
+    overflow: visible !important;
+    clip-path: none !important;
+}
 
 .controller.xbox {
     background: url('base.png') no-repeat top left !important;
@@ -8,7 +13,7 @@
     height: 630px !important;
     width: 630px !important;
     position: relative !important;
-    top: 140px !important;
+    top: 150px !important;
     left: 0 !important;
     margin: 0 auto !important;
     transform: none !important;
