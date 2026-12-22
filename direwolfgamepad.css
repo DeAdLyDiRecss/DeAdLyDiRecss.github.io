@@ -59,7 +59,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     width: 630px !important;
     height: 630px !important;
     transform: none !important;
-    opacity: var(--value, 0) !important;
+    opacity: 0;
 }
 
 .controller.xbox .trigger.pressed, .xbox .trigger.pressed {
