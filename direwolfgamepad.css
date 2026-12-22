@@ -1,0 +1,266 @@
+/* =========================================================
+   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (1000x1000)
+   ========================================================= */
+
+.controller.xbox {
+    background: url('base.png') no-repeat top left !important;
+    height: 1000px !important;
+    width: 1000px !important;
+    position: relative !important;
+}
+
+.controller.xbox.disconnected {
+    background: url('base.png') no-repeat top left !important;
+    opacity: 0.4 !important;
+}
+
+.controller.xbox.disconnected div {
+    display: none !important;
+}
+
+/* --- TRIGGERS (LT & RT) --- */
+.controller.xbox .triggers {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+}
+
+.controller.xbox .trigger {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.controller.xbox .trigger::before,
+.controller.xbox .trigger::after {
+    display: none !important;
+}
+
+.controller.xbox .trigger.left {
+    background: url('trigger-left-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .trigger.left.pressed {
+    background: url('trigger-left-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .trigger.right {
+    background: url('trigger-right-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .trigger.right.pressed {
+    background: url('trigger-right-pressed.png') no-repeat top left !important;
+}
+
+/* --- BUMPERS (LB & RB) --- */
+.controller.xbox .bumpers {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+}
+
+.controller.xbox .bumper {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.controller.xbox .bumper.left {
+    background: url('bumper-left-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .bumper.left.pressed {
+    background: url('bumper-left-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .bumper.right {
+    background: url('bumper-right-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .bumper.right.pressed {
+    background: url('bumper-right-pressed.png') no-repeat top left !important;
+}
+
+/* --- START & BACK (MENU & VIEW) --- */
+.controller.xbox .arrows {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+}
+
+.controller.xbox .back,
+.controller.xbox .start {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    opacity: 1 !important;
+}
+
+.controller.xbox .back {
+    background: url('back-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .back.pressed {
+    background: url('back-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .start {
+    background: url('start-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .start.pressed {
+    background: url('start-pressed.png') no-repeat top left !important;
+}
+
+/* --- ABXY KNAPPAR --- */
+.controller.xbox .abxy {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    background: none !important;
+}
+
+.controller.xbox .button {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    margin: 0 !important;
+    opacity: 1 !important;
+}
+
+.controller.xbox .a {
+    background: url('a-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .a.pressed {
+    background: url('a-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .b {
+    background: url('b-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .b.pressed {
+    background: url('b-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .x {
+    background: url('x-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .x.pressed {
+    background: url('x-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .y {
+    background: url('y-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .y.pressed {
+    background: url('y-pressed.png') no-repeat top left !important;
+}
+
+/* --- SPAKAR (LS & RS) --- */
+.controller.xbox .sticks {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+}
+
+.controller.xbox .stick {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    opacity: 1 !important;
+}
+
+.controller.xbox .stick.left {
+    background: url('stick-left-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .stick.left.pressed {
+    background: url('stick-left-pressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .stick.right {
+    background: url('stick-right-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .stick.right.pressed {
+    background: url('stick-right-pressed.png') no-repeat top left !important;
+}
+
+/* --- D-PAD (STYRKORS) --- */
+.controller.xbox .dpad {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    background: url('dpad-unpressed.png') no-repeat top left !important;
+}
+
+.controller.xbox .face {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 1000px !important;
+    height: 1000px !important;
+    background: url('dpad-pressed.png') no-repeat top left !important;
+    opacity: 0 !important;
+}
+
+.controller.xbox .face.pressed {
+    opacity: 1 !important;
+}
+
+/* Klipper ut varje riktning på D-pad så bara rätt pil lyser */
+.controller.xbox .face.up {
+    clip-path: polygon(30% 50%, 45% 50%, 40% 60%, 35% 60%) !important;
+}
+
+.controller.xbox .face.down {
+    clip-path: polygon(35% 60%, 40% 60%, 45% 70%, 30% 70%) !important;
+}
+
+.controller.xbox .face.left {
+    clip-path: polygon(30% 50%, 37.5% 60%, 30% 70%) !important;
+}
+
+.controller.xbox .face.right {
+    clip-path: polygon(45% 50%, 37.5% 60%, 45% 70%) !important;
+}
+
+/* Döljer Xbox original-spelarlampor helt */
+.controller.xbox .quadrant,
+.controller.xbox .pl {
+    display: none !important;
+}
