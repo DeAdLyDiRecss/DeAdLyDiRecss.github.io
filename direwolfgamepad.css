@@ -37,6 +37,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     left: 0 !important;
     width: 630px !important;
     height: 630px !important;
+    clip-path: none !important;
 }
 
 .controller.xbox .triggers::before, .xbox .triggers::before {
@@ -59,11 +60,27 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     width: 630px !important;
     height: 630px !important;
     transform: none !important;
-    opacity: 0;
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+    opacity: var(--value, 0) !important;
 }
 
-.controller.xbox .trigger.pressed, .xbox .trigger.pressed {
+.controller.xbox .trigger.pressed, .xbox .trigger.pressed,
+.controller.xbox .trigger[style*="inset(0"], .xbox .trigger[style*="inset(0"],
+.controller.xbox .trigger[style*="inset(1"], .xbox .trigger[style*="inset(1"],
+.controller.xbox .trigger[style*="inset(2"], .xbox .trigger[style*="inset(2"],
+.controller.xbox .trigger[style*="inset(3"], .xbox .trigger[style*="inset(3"],
+.controller.xbox .trigger[style*="inset(4"], .xbox .trigger[style*="inset(4"],
+.controller.xbox .trigger[style*="inset(5"], .xbox .trigger[style*="inset(5"],
+.controller.xbox .trigger[style*="inset(6"], .xbox .trigger[style*="inset(6"],
+.controller.xbox .trigger[style*="inset(7"], .xbox .trigger[style*="inset(7"],
+.controller.xbox .trigger[style*="inset(8"], .xbox .trigger[style*="inset(8"],
+.controller.xbox .trigger[style*="inset(9"], .xbox .trigger[style*="inset(9"] {
     opacity: 1 !important;
+}
+
+.controller.xbox .trigger[style*="inset(100%"], .xbox .trigger[style*="inset(100%"] {
+    opacity: 0 !important;
 }
 
 .controller.xbox .trigger::before, .controller.xbox .trigger::after,
@@ -296,14 +313,3 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
 }
 
 .controller.xbox .face.left, .xbox .face.left {
-    clip-path: polygon(30% 50%, 37.5% 60%, 30% 70%) !important;
-}
-
-.controller.xbox .face.right, .xbox .face.right {
-    clip-path: polygon(45% 50%, 37.5% 60%, 45% 70%) !important;
-}
-
-.controller.xbox .quadrant, .controller.xbox .pl,
-.xbox .quadrant, .xbox .pl {
-    display: none !important;
-}
