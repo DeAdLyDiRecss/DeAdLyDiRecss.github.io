@@ -1,16 +1,20 @@
 /* =========================================================
-   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (1000x1000)
+   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (Scaled 630x630)
    ========================================================= */
 
 .controller.xbox {
     background: url('base.png') no-repeat top left !important;
-    height: 1000px !important;
-    width: 1000px !important;
+    background-size: 630px 630px !important;
+    height: 630px !important;
+    width: 630px !important;
     position: relative !important;
+    margin: 0 auto !important;
+    overflow: visible !important;
 }
 
 .controller.xbox.disconnected {
     background: url('base.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
     opacity: 0.4 !important;
 }
 
@@ -23,16 +27,17 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
 }
 
 .controller.xbox .trigger {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
+    background-size: 630px 630px !important;
     opacity: 1 !important;
     transform: none !important;
 }
@@ -44,18 +49,22 @@
 
 .controller.xbox .trigger.left {
     background: url('trigger-left-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .trigger.left.pressed {
     background: url('trigger-left-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .trigger.right {
     background: url('trigger-right-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .trigger.right.pressed {
     background: url('trigger-right-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 /* --- BUMPERS (LB & RB) --- */
@@ -63,34 +72,38 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
 }
 
 .controller.xbox .bumper {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     opacity: 1 !important;
     transform: none !important;
 }
 
 .controller.xbox .bumper.left {
     background: url('bumper-left-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .bumper.left.pressed {
     background: url('bumper-left-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .bumper.right {
     background: url('bumper-right-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .bumper.right.pressed {
     background: url('bumper-right-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 /* --- START & BACK (MENU & VIEW) --- */
@@ -98,8 +111,8 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
 }
 
 .controller.xbox .back,
@@ -107,25 +120,29 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     opacity: 1 !important;
 }
 
 .controller.xbox .back {
     background: url('back-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .back.pressed {
     background: url('back-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .start {
     background: url('start-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .start.pressed {
     background: url('start-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 /* --- ABXY KNAPPAR --- */
@@ -133,8 +150,8 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     background: none !important;
 }
 
@@ -144,42 +161,50 @@
     left: 0 !important;
     right: auto !important;
     bottom: auto !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     margin: 0 !important;
     opacity: 1 !important;
 }
 
 .controller.xbox .a {
     background: url('a-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .a.pressed {
     background: url('a-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .b {
     background: url('b-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .b.pressed {
     background: url('b-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .x {
     background: url('x-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .x.pressed {
     background: url('x-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .y {
     background: url('y-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .y.pressed {
     background: url('y-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 /* --- SPAKAR (LS & RS) --- */
@@ -187,33 +212,37 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
 }
 
 .controller.xbox .stick {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     opacity: 1 !important;
 }
 
 .controller.xbox .stick.left {
     background: url('stick-left-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .stick.left.pressed {
     background: url('stick-left-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .stick.right {
     background: url('stick-right-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .stick.right.pressed {
     background: url('stick-right-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 /* --- D-PAD (STYRKORS) --- */
@@ -221,9 +250,10 @@
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     background: url('dpad-unpressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
 }
 
 .controller.xbox .face {
@@ -232,9 +262,10 @@
     left: 0 !important;
     right: auto !important;
     bottom: auto !important;
-    width: 1000px !important;
-    height: 1000px !important;
+    width: 630px !important;
+    height: 630px !important;
     background: url('dpad-pressed.png') no-repeat top left !important;
+    background-size: 630px 630px !important;
     opacity: 0 !important;
 }
 
