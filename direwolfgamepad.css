@@ -1,5 +1,5 @@
 /* =========================================================
-   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (Overlay Ready)
+   DeAdLy SQUAD - Direwolf Custom Gamepad CSS (Universal)
    ========================================================= */
 
 html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
@@ -7,7 +7,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     clip-path: none !important;
 }
 
-.xbox {
+.controller.xbox, .xbox {
     background: url('base.png') no-repeat top left !important;
     background-size: 630px 630px !important;
     height: 630px !important;
@@ -20,18 +20,18 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     overflow: visible !important;
 }
 
-.xbox.disconnected {
+.controller.xbox.disconnected, .xbox.disconnected {
     background: url('base.png') no-repeat top left !important;
     background-size: 630px 630px !important;
     opacity: 0.4 !important;
 }
 
-.xbox.disconnected div {
+.controller.xbox.disconnected div, .xbox.disconnected div {
     display: none !important;
 }
 
 /* --- TRIGGERS (LT & RT) --- */
-.xbox .triggers {
+.controller.xbox .triggers, .xbox .triggers {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -39,7 +39,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     height: 630px !important;
 }
 
-.xbox .triggers::before {
+.controller.xbox .triggers::before, .xbox .triggers::before {
     content: "" !important;
     position: absolute !important;
     top: 0 !important;
@@ -52,7 +52,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     pointer-events: none !important;
 }
 
-.xbox .trigger {
+.controller.xbox .trigger, .xbox .trigger {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -62,27 +62,27 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     opacity: var(--value, 0) !important;
 }
 
-.xbox .trigger.pressed {
+.controller.xbox .trigger.pressed, .xbox .trigger.pressed {
     opacity: 1 !important;
 }
 
-.xbox .trigger::before,
-.xbox .trigger::after {
+.controller.xbox .trigger::before, .controller.xbox .trigger::after,
+.xbox .trigger::before, .xbox .trigger::after {
     display: none !important;
 }
 
-.xbox .trigger.left {
+.controller.xbox .trigger.left, .xbox .trigger.left {
     background: url('trigger-left-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .trigger.right {
+.controller.xbox .trigger.right, .xbox .trigger.right {
     background: url('trigger-right-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
 /* --- BUMPERS (LB & RB) --- */
-.xbox .bumpers {
+.controller.xbox .bumpers, .xbox .bumpers {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -90,7 +90,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     height: 630px !important;
 }
 
-.xbox .bumper {
+.controller.xbox .bumper, .xbox .bumper {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -100,28 +100,28 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     transform: none !important;
 }
 
-.xbox .bumper.left {
+.controller.xbox .bumper.left, .xbox .bumper.left {
     background: url('bumper-left-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .bumper.left.pressed {
+.controller.xbox .bumper.left.pressed, .xbox .bumper.left.pressed {
     background: url('bumper-left-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .bumper.right {
+.controller.xbox .bumper.right, .xbox .bumper.right {
     background: url('bumper-right-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .bumper.right.pressed {
+.controller.xbox .bumper.right.pressed, .xbox .bumper.right.pressed {
     background: url('bumper-right-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
 /* --- START & BACK --- */
-.xbox .arrows {
+.controller.xbox .arrows, .xbox .arrows {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -129,8 +129,8 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     height: 630px !important;
 }
 
-.xbox .back,
-.xbox .start {
+.controller.xbox .back, .controller.xbox .start,
+.xbox .back, .xbox .start {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -139,28 +139,28 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     opacity: 1 !important;
 }
 
-.xbox .back {
+.controller.xbox .back, .xbox .back {
     background: url('back-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .back.pressed {
+.controller.xbox .back.pressed, .xbox .back.pressed {
     background: url('back-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .start {
+.controller.xbox .start, .xbox .start {
     background: url('start-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .start.pressed {
+.controller.xbox .start.pressed, .xbox .start.pressed {
     background: url('start-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
 /* --- ABXY KNAPPAR --- */
-.xbox .abxy {
+.controller.xbox .abxy, .xbox .abxy {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -169,7 +169,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     background: none !important;
 }
 
-.xbox .button {
+.controller.xbox .button, .xbox .button {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -181,48 +181,48 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     opacity: 1 !important;
 }
 
-.xbox .a {
+.controller.xbox .a, .xbox .a {
     background: url('a-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .a.pressed {
+.controller.xbox .a.pressed, .xbox .a.pressed {
     background: url('a-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .b {
+.controller.xbox .b, .xbox .b {
     background: url('b-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .b.pressed {
+.controller.xbox .b.pressed, .xbox .b.pressed {
     background: url('b-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .x {
+.controller.xbox .x, .xbox .x {
     background: url('x-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .x.pressed {
+.controller.xbox .x.pressed, .xbox .x.pressed {
     background: url('x-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .y {
+.controller.xbox .y, .xbox .y {
     background: url('y-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .y.pressed {
+.controller.xbox .y.pressed, .xbox .y.pressed {
     background: url('y-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
 /* --- SPAKAR (LS & RS) --- */
-.xbox .sticks {
+.controller.xbox .sticks, .xbox .sticks {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -230,7 +230,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     height: 630px !important;
 }
 
-.xbox .stick {
+.controller.xbox .stick, .xbox .stick {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -239,28 +239,28 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     opacity: 1 !important;
 }
 
-.xbox .stick.left {
+.controller.xbox .stick.left, .xbox .stick.left {
     background: url('stick-left-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .stick.left.pressed {
+.controller.xbox .stick.left.pressed, .xbox .stick.left.pressed {
     background: url('stick-left-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .stick.right {
+.controller.xbox .stick.right, .xbox .stick.right {
     background: url('stick-right-unpressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
-.xbox .stick.right.pressed {
+.controller.xbox .stick.right.pressed, .xbox .stick.right.pressed {
     background: url('stick-right-pressed.png') no-repeat top left !important;
     background-size: 630px 630px !important;
 }
 
 /* --- D-PAD --- */
-.xbox .dpad {
+.controller.xbox .dpad, .xbox .dpad {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -270,7 +270,7 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     background-size: 630px 630px !important;
 }
 
-.xbox .face {
+.controller.xbox .face, .xbox .face {
     position: absolute !important;
     top: 0 !important;
     left: 0 !important;
@@ -283,27 +283,27 @@ html, body, #gamepads, .gamepads, .controller-wrapper, [class*="controller"] {
     opacity: 0 !important;
 }
 
-.xbox .face.pressed {
+.controller.xbox .face.pressed, .xbox .face.pressed {
     opacity: 1 !important;
 }
 
-.xbox .face.up {
+.controller.xbox .face.up, .xbox .face.up {
     clip-path: polygon(30% 50%, 45% 50%, 40% 60%, 35% 60%) !important;
 }
 
-.xbox .face.down {
+.controller.xbox .face.down, .xbox .face.down {
     clip-path: polygon(35% 60%, 40% 60%, 45% 70%, 30% 70%) !important;
 }
 
-.xbox .face.left {
+.controller.xbox .face.left, .xbox .face.left {
     clip-path: polygon(30% 50%, 37.5% 60%, 30% 70%) !important;
 }
 
-.xbox .face.right {
+.controller.xbox .face.right, .xbox .face.right {
     clip-path: polygon(45% 50%, 37.5% 60%, 45% 70%) !important;
 }
 
-.xbox .quadrant,
-.xbox .pl {
+.controller.xbox .quadrant, .controller.xbox .pl,
+.xbox .quadrant, .xbox .pl {
     display: none !important;
 }
